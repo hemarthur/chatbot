@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assistant-s8-academique"
+version = "0.1.0"
+description = "Prototype RAG local pour la mobilité académique au semestre 8"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "streamlit==1.40.2",
+  "chromadb==0.5.20",
+  "pypdf==5.1.0",
+  "python-docx==1.1.2",
+  "python-pptx==1.0.2",
+  "requests==2.32.3",
+  "urllib3==2.2.3",
+  "charset-normalizer==3.4.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3", "reportlab==4.2.5", "chardet==5.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["src"]

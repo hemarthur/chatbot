@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: assistant-s8-academique
+Version: 0.1.0
+Summary: Prototype RAG local pour la mobilité académique au semestre 8
+Requires-Python: <3.13,>=3.11
+Requires-Dist: streamlit==1.40.2
+Requires-Dist: chromadb==0.5.20
+Requires-Dist: pypdf==5.1.0
+Requires-Dist: python-docx==1.1.2
+Requires-Dist: python-pptx==1.0.2
+Requires-Dist: requests==2.32.3
+Requires-Dist: urllib3==2.2.3
+Requires-Dist: charset-normalizer==3.4.0
+Provides-Extra: test
+Requires-Dist: pytest==8.3.3; extra == "test"
+Requires-Dist: reportlab==4.2.5; extra == "test"
+Requires-Dist: chardet==5.2.0; extra == "test"

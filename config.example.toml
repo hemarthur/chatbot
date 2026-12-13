@@ -1,0 +1,25 @@
+[paths]
+documents_dir = "data/documents"
+chroma_dir = "data/chroma"
+catalog_path = "data/catalog.json"
+manifest_path = "data/index_manifest.json"
+conversations_dir = "data/conversations"
+
+[ollama]
+# Seules les adresses locales sont acceptées par l'application.
+base_url = "http://127.0.0.1:11434"
+chat_model = "qwen2.5:3b"
+embedding_model = "bge-m3:latest"
+timeout_seconds = 120
+temperature = 0.1
+
+[index]
+collection_name = "s8_academique"
+chunk_size = 1100
+chunk_overlap = 160
+embedding_batch_size = 16
+retrieval_candidates = 12
+top_k = 5
+max_semantic_distance = 1.25
+min_hybrid_score = 0.08
+
